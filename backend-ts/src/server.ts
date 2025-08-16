@@ -2,6 +2,9 @@ import app from './app';
 import { env } from './config/env';
 import sequelize from './config/db';
 import { createAdminIfNotExists } from './services/authService';
+import './models/category';
+import './models/service';
+import './models/servicePriceOption';
 
 const startServer = async () => {
   try {
