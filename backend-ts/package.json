@@ -3,9 +3,9 @@
   "version": "1.0.0",
   "main": "src/server.ts",
   "scripts": {
-  "dev": "ts-node-dev --respawn --transpile-only --project tsconfig.json src/server.ts",
-  "start": "node dist/server.js",
-  "build": "tsc"
+    "dev": "ts-node-dev --respawn --transpile-only --project tsconfig.json src/server.ts",
+    "start": "node dist/server.js",
+    "build": "tsc"
   },
   "keywords": [],
   "author": "",
@@ -23,6 +23,7 @@
   },
   "devDependencies": {
     "@types/bcryptjs": "^2.4.6",
+    "@types/cors": "^2.8.19",
     "@types/express": "^5.0.3",
     "@types/jsonwebtoken": "^9.0.10",
     "@types/node": "^24.3.0",
